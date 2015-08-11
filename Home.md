@@ -2,7 +2,7 @@
 * <del>__master__ - Not being used now (__NOT BEING MAINTAINED__).</del>
 * __b2g-ril_v7__ - Being used for emulator-ics.
 * __b2g-jellybean__ - Being used for emulator-jb (__NOT BEING MAINTAINED__).
-* __b2g-kitkat__ - Being used for emulator-kk (__NOT BEING MAINTAINED__).
+* __b2g-kitkat__ - Being used for emulator-kk.
 * __b2g-lollipop-mr1__ - Being used for emualtor-l (__Porting stage__).
 
 #### How to maintain branches
